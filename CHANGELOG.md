@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [Unreleased]
+
+### Removed
+
+- Committed `composer.lock`, which only kept outdated dependencies with security alerts in the repository.
+
 ## [0.4.0] - 2026-09-23
 
 _Stable release based on [0.4.0-rc.1]._
